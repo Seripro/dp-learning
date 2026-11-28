@@ -5,6 +5,6 @@ const fib = (n) => {
 };
 
 const start = performance.now() / 1000;
-console.log(fib(100));
+console.log(fib(45));
 const end = performance.now() / 1000;
 console.log(`実行時間（秒）：${end - start}`);
